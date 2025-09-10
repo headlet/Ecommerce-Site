@@ -209,10 +209,10 @@ if (count($recommendations) < $limit) {
                                 <i class="fas fa-bolt"></i> Buy Now
                             </a>
                         <?php else: ?>
-                            <button type="button" onclick="window.location.href='customerforms.php'" class="btn btn-cart">
+                            <button type="button" onclick="window.location.href='customerlogin.php'" class="btn btn-cart">
                                 <i class="fas fa-shopping-cart"></i> Add to Cart
                             </button>
-                            <a href="customerforms.php" class="btn btn-buy">
+                            <a href="customerlogin.php" class="btn btn-buy">
                                 <i class="fas fa-bolt"></i> Buy Now
                             </a>
                         <?php endif; ?>
